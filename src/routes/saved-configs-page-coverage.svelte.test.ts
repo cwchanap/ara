@@ -15,8 +15,7 @@ const invalidateAllMock = vi.hoisted(() => vi.fn());
 // Capture the enhance submit callback for the rename form
 const enhanceState = vi.hoisted(() => ({
 	capturedRenameCallback: null as
-		| ((props: { result: { type: string }; update: () => Promise<void> }) => Promise<void>)
-		| null
+		((props: { result: { type: string }; update: () => Promise<void> }) => Promise<void>) | null
 }));
 
 const originalShowModal = HTMLDialogElement.prototype.showModal;

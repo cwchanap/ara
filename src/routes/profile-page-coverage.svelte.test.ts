@@ -7,8 +7,7 @@ import type { Profile } from '$lib/types';
 // Capture the enhance submit callback so we can invoke it directly.
 const enhanceState = vi.hoisted(() => ({
 	capturedSubmitCallback: null as
-		| (() => (props: { update: () => Promise<void> }) => Promise<void>)
-		| null
+		(() => (props: { update: () => Promise<void> }) => Promise<void>) | null
 }));
 
 vi.mock('$app/paths', () => ({ base: '' }));

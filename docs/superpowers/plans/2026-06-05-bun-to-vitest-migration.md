@@ -123,9 +123,7 @@ let operationLog: string[] = [];
 
 const ensureProfileForUser = mock(async () => {
 	operationLog.push('provision');
-	return {
-		/*...*/
-	};
+	return {/*...*/};
 });
 const mockReturning = async () => {
 	if (mockDbInsertShouldThrow) throw new Error('DB connection failed');
@@ -142,9 +140,7 @@ mock.module('$lib/server/db', () => ({
 			}
 		})
 	},
-	savedConfigurations: {
-		/* ...field stubs... */
-	}
+	savedConfigurations: {/* ...field stubs... */}
 }));
 mock.module('$lib/server/profile-provisioning', () => ({ ensureProfileForUser }));
 
@@ -173,9 +169,7 @@ const h = vi.hoisted(() => {
 	};
 	const ensureProfileForUser = vi.fn(async () => {
 		state.operationLog.push('provision');
-		return {
-			/*...*/
-		};
+		return {/*...*/};
 	});
 	const mockReturning = async () => {
 		if (state.mockDbInsertShouldThrow) throw new Error('DB connection failed');
@@ -194,9 +188,7 @@ vi.mock('$lib/server/db', () => ({
 			}
 		})
 	},
-	savedConfigurations: {
-		/* ...field stubs, unchanged... */
-	}
+	savedConfigurations: {/* ...field stubs, unchanged... */}
 }));
 vi.mock('$lib/server/profile-provisioning', () => ({
 	ensureProfileForUser: h.ensureProfileForUser

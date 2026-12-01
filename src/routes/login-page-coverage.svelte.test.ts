@@ -7,8 +7,7 @@ import LoginPage from './login/+page.svelte';
 // Svelte actions receive (node, ...args), so enhance(formEl, callback).
 const enhanceState = vi.hoisted(() => ({
 	capturedSubmitCallback: null as
-		| (() => (props: { update: () => Promise<void> }) => Promise<void>)
-		| null
+		(() => (props: { update: () => Promise<void> }) => Promise<void>) | null
 }));
 
 vi.mock('$app/forms', () => ({
