@@ -445,9 +445,8 @@ describe('lorenz compare – swap', () => {
 
 	it('swap carries extended fields (solver, viewMode, trailLength) to the other side', async () => {
 		// Encode left with extended fields, right without
-		const { encodeComparisonState, decodeComparisonState } = await import(
-			'$lib/comparison-url-state'
-		);
+		const { encodeComparisonState, decodeComparisonState } =
+			await import('$lib/comparison-url-state');
 		const state = encodeComparisonState({
 			compare: true,
 			left: {

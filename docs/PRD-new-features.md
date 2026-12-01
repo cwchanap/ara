@@ -113,18 +113,20 @@ Curated collection of interesting parameter configurations with educational desc
 #### Preset Examples
 
 **Lorenz Attractor:**
-| Preset Name | Parameters | Description |
-|-------------|------------|-------------|
-| Classic Butterfly | σ=10, ρ=28, β=8/3 | The original Lorenz parameters that revealed chaos |
-| Periodic Window | σ=10, ρ=99.65, β=8/3 | Islands of order within chaos |
-| Transient Chaos | σ=10, ρ=21, β=8/3 | System appears chaotic but eventually settles |
+
+| Preset Name       | Parameters           | Description                                        |
+| ----------------- | -------------------- | -------------------------------------------------- |
+| Classic Butterfly | σ=10, ρ=28, β=8/3    | The original Lorenz parameters that revealed chaos |
+| Periodic Window   | σ=10, ρ=99.65, β=8/3 | Islands of order within chaos                      |
+| Transient Chaos   | σ=10, ρ=21, β=8/3    | System appears chaotic but eventually settles      |
 
 **Logistic Map:**
-| Preset Name | Parameters | Description |
-|-------------|------------|-------------|
-| Period Doubling | r=3.2 → 3.57 | Watch order dissolve into chaos |
-| Chaos | r=4.0 | Fully chaotic regime |
-| Period-3 Window | r=3.83 | Stable period-3 orbit within chaos |
+
+| Preset Name     | Parameters   | Description                        |
+| --------------- | ------------ | ---------------------------------- |
+| Period Doubling | r=3.2 → 3.57 | Watch order dissolve into chaos    |
+| Chaos           | r=4.0        | Fully chaotic regime               |
+| Period-3 Window | r=3.83       | Stable period-3 orbit within chaos |
 
 #### Technical Requirements
 

@@ -54,9 +54,8 @@ vi.mock('$lib/components/visualizations/GingerbreadmanRenderer.svelte', async ()
 });
 
 vi.mock('$lib/components/comparison/ComparisonLayout.svelte', async () => {
-	const module = await import(
-		'$lib/components/testing/GingerbreadmanComparisonLayoutStub.svelte'
-	);
+	const module =
+		await import('$lib/components/testing/GingerbreadmanComparisonLayoutStub.svelte');
 	return { default: module.default };
 });
 

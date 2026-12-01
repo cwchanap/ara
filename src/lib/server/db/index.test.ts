@@ -33,9 +33,8 @@ describe('database client initialization', () => {
 	});
 
 	test('module exports db instance and schema tables', async () => {
-		const { db, profiles, savedConfigurations, sharedConfigurations } = await import(
-			'./index.js'
-		);
+		const { db, profiles, savedConfigurations, sharedConfigurations } =
+			await import('./index.js');
 
 		expect(db).toBeDefined();
 		expect(profiles).toBeDefined();

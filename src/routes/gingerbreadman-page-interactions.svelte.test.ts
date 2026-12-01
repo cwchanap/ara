@@ -61,9 +61,8 @@ vi.mock('$lib/components/ui/VisualizationAlerts.svelte', async () => {
 // Renderer stub exposes IC/iterations + fidelity so draft-vs-committed paths
 // (preview fidelity → draftX0, full → committed x0) are observable.
 vi.mock('$lib/components/visualizations/GingerbreadmanRenderer.svelte', async () => {
-	const { default: Stub } = await import(
-		'$lib/components/testing/GingerbreadmanRendererStub.svelte'
-	);
+	const { default: Stub } =
+		await import('$lib/components/testing/GingerbreadmanRendererStub.svelte');
 	return { default: Stub };
 });
 

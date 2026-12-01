@@ -67,9 +67,8 @@ vi.mock('$env/dynamic/public', () => ({
 	env: { PUBLIC_NEON_AUTH_URL: 'https://auth.example.test' }
 }));
 
-const { createHandle, fetchServerSession: actualFetchServerSession } = await import(
-	'./hooks.server'
-);
+const { createHandle, fetchServerSession: actualFetchServerSession } =
+	await import('./hooks.server');
 const handle = createHandle({
 	createNeonAuthClient: h.createNeonAuthClient,
 	exchangeOAuthVerifier: h.exchangeOAuthVerifier,

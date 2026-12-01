@@ -1464,9 +1464,7 @@ Sliders (schema): `a, b, c, d, iterations, zoom, pointSize, opacity` (transcribe
 	moduleNumber="<NN>"
 	paramDefs={cliffordParamDefs}
 	buildParameters={build}
-	formula={[
-		/* exact lines from current page */
-	]}
+	formula={[/* exact lines from current page */]}
 	description={{ heading: 'DATA_LOG: CLIFFORD_ATTRACTOR', body: '<body>' }}
 	isAuthenticated={!!data?.session}
 	onExtraParametersLoaded={(p) => applyExtras(p as CliffordParameters)}

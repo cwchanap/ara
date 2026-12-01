@@ -81,9 +81,8 @@ describe('gumowski-mira page – edge cases', () => {
 
 	it('applyPreset returns early when preset id is not found', async () => {
 		// Import the real presets so the page can initialize with the default.
-		const { GUMOWSKI_MIRA_PRESETS, DEFAULT_GUMOWSKI_MIRA_PRESET_ID } = await import(
-			'$lib/gumowski-mira-presets'
-		);
+		const { GUMOWSKI_MIRA_PRESETS, DEFAULT_GUMOWSKI_MIRA_PRESET_ID } =
+			await import('$lib/gumowski-mira-presets');
 		// getPreset returns the real preset for the default id (needed for init),
 		// but returns undefined for 'ordered-curves' to exercise the guard.
 		getPresetMock.mockImplementation((id: string) => {
